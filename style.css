@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+.card {
+    width: 300px;
+    height: 400px;
+    background: white;
+    border: 2px solid black;
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    text-align: center;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
+.name {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.desc {
+    font-size: 16px;
+    margin-top: 10px;
+}
